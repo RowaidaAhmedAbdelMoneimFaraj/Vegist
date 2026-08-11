@@ -1,0 +1,2545 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    height: 21vh;
+    position: relative;
+}
+
+a {
+    text-decoration: none;
+}
+
+.upper-header {
+    text-align: center;
+    width: 100%;
+    height: 25%;
+    border-bottom: 1px solid rgba(0, 0, 0, 10%);
+    background-color: #232323;
+}
+
+.upper-header p {
+    padding-top: 12px;
+    font-weight: 800;
+    color: aliceblue;
+}
+
+.upper-header p span {
+    color: #f5ab1e;
+}
+
+.lower-header {
+    background-color: white;
+    position: relative;
+    width: 100%;
+    height: 75%;
+}
+
+.lower-header nav {
+    width: 65%;
+    position: relative;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.lower-header nav .upper-nav {
+    width: 100%;
+    height: 60%;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.lower-header nav .upper-nav .logo {
+    width: 20%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.lower-header nav .upper-nav .logo img {
+    width: 50%;
+    height: 100%;
+}
+
+.lower-header nav .upper-nav .search {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    align-items: center;
+}
+
+.lower-header nav .upper-nav .search input {
+    width: 98%;
+    height: 40px;
+    border-radius: 50px;
+    padding: 20px 20px;
+    position: relative;
+    border: 1px solid #dee2e6;
+    font-size: 16px;
+}
+
+.lower-header nav .upper-nav .search button {
+    position: absolute;
+    border: none;
+    right: 0px;
+    background-color: #333333;
+    padding: 12px;
+    color: white;
+    border-radius: 50px;
+    transition: .2s background-color;
+    cursor: pointer;
+}
+
+.lower-header nav .upper-nav .search button:hover {
+    background-color: #f5ab1e;
+}
+
+.lower-header nav .upper-nav .icons ul {
+    display: flex;
+    height: 100%;
+    width: 40%;
+    list-style: none;
+}
+
+.lower-header nav .upper-nav .icons {
+    position: relative;
+    height: 100%;
+    left: 50%;
+    width: 50%;
+}
+
+.lower-header nav .upper-nav .icons ul li {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+.lower-header nav .upper-nav .icons ul li i {
+    font-size: 28px;
+    position: relative;
+    transition: 0.2s all ease-in-out;
+    padding: 2px;
+}
+
+.lower-header nav .upper-nav .icons ul li .account {
+    font-size: 12px;
+}
+
+.lower-header nav .upper-nav .icons ul li .account h4 {
+    font-size: 18px;
+}
+
+.lower-header nav .upper-nav .icons ul li .account h4,
+.lower-header nav .upper-nav .icons ul li .fa-heart,
+.lower-header nav .upper-nav .icons ul li .fa-bag-shopping {
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+}
+
+.lower-header nav .upper-nav .icons ul li span.circle {
+    position: absolute;
+    top: 25%;
+    font-size: 12px;
+    left: 70%;
+    font-weight: 600;
+    padding: 1px 4px;
+    color: white;
+    border-radius: 50%;
+    background-color: #f5ab1e;
+
+}
+
+.lower-header nav .upper-nav .icons ul li .account a {
+    transition: all 0.2s ease-in-out;
+    color: #333333;
+}
+
+.lower-header nav .upper-nav .icons ul li:hover .fa-user,
+.lower-header nav .upper-nav .icons ul li h4:hover,
+.lower-header nav .upper-nav .icons ul li .account a:hover {
+    color: #f5ab1e;
+}
+
+.lower-header nav .upper-nav .icons ul li .fa-heart,
+.lower-header nav .upper-nav .icons ul li .fa-bag-shopping {
+    padding: 20px;
+}
+
+.lower-header nav .upper-nav .icons ul li .fa-heart:hover,
+.lower-header nav .upper-nav .icons ul li .fa-bag-shopping:hover {
+    color: #f5ab1e;
+
+}
+
+.lower-header nav .lower-nav {
+    width: 100%;
+    height: 40%;
+    position: relative;
+}
+
+.lower-header nav .lower-nav {
+    position: relative;
+    display: flex;
+}
+
+.lower-header nav .lower-nav .main-links {
+    display: flex;
+    list-style: none;
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.lower-header nav .lower-nav .main-links li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    position: relative;
+    height: 75%;
+}
+
+.lower-header nav .lower-nav .main-links .border-right {
+    border-right: 1px solid #dee2e6;
+}
+
+.lower-header nav .lower-nav .main-links li a {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transition: all 0.2s ease-in-out;
+    white-space: nowrap;
+    transform: translate(-50%, -50%);
+    color: #333333;
+    font-size: 15px;
+
+}
+
+.lower-header nav .lower-nav .main-links li a i {
+    font-size: 10px;
+}
+
+.lower-header nav .lower-nav .main-links li a:hover {
+    color: #f5ab1e;
+}
+
+.lower-header nav .lower-nav .main-links li .sign {
+    font-weight: 600;
+    padding: 1px 4px;
+    font-size: 8px;
+    color: white;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #a81f1f;
+}
+
+.lower-header nav .lower-nav .hotline {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+}
+
+.lower-header nav .lower-nav .hotline .tel h4 {
+    color: #232323;
+    font-size: 18px;
+    padding-top: 12px;
+}
+
+main .hero-section {
+    width: 100%;
+    position: relative;
+    height: 79vh;
+    overflow: hidden;
+}
+
+main .hero-section .carousel,
+main .hero-section .carousel-inner,
+main .hero-section .carousel-item {
+    height: 95%;
+}
+
+main .hero-section .carousel-item img {
+    width: 100%;
+    height: 100%;
+}
+
+main .hero-section .carousel-item .content {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    width: 20%;
+    height: 38%;
+}
+
+main .hero-section .carousel-item .content3 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 38%;
+}
+
+main .hero-section .carousel-item .content3 span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+main .hero-section .carousel-item .content3 p {
+    width: 100%;
+    text-align: center;
+    line-height: 1;
+    font-weight: 500;
+    font-size: 55px;
+}
+
+main .hero-section .carousel-item .content3 .shop-now {
+    padding: 10px 30px;
+    background-color: #f5ab1e;
+    color: white;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+    border: 3px solid #f5ab1e;
+}
+
+main .hero-section .carousel-item .content3 .shop-now:hover {
+    background-color: transparent;
+
+}
+
+main .hero-section .carousel-item .content span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+main .hero-section .carousel-item .content p {
+    width: 85%;
+    line-height: 1;
+    font-weight: 500;
+    font-size: 55px;
+    margin-bottom: 8%;
+}
+
+main .hero-section .carousel-item .content .shop-now {
+    padding: 10px 30px;
+    background-color: #f5ab1e;
+    color: white;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+    border: 3px solid #f5ab1e;
+}
+
+main .hero-section .carousel-item .content .shop-now:hover {
+    background-color: transparent;
+}
+
+main .hero-section .carousel-item .content2 {
+    position: absolute;
+    top: 50%;
+    right: -12%;
+    transform: translate(-50%, -50%);
+    width: 45%;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    text-align: right;
+    height: 45%;
+}
+
+main .hero-section .carousel-item .content2 span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+main .hero-section .carousel-item .content2 p {
+    width: 55%;
+    line-height: 1;
+    font-weight: 600;
+    font-size: 55px;
+    margin-bottom: 8%;
+}
+
+main .hero-section .carousel-item .content2 .shop-now {
+    padding: 10px 30px;
+    background-color: #f5ab1e;
+    color: white;
+    border-radius: 50px;
+    border: 3px solid #f5ab1e;
+    transition: all 0.2s ease-in-out;
+}
+
+main .hero-section .carousel-item .content2 .shop-now:hover {
+    background-color: transparent;
+    border: 3px solid #f5ab1e;
+}
+
+main .cards {
+    width: 100%;
+    position: relative;
+    height: 55vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+main .cards .card {
+    width: 32%;
+    height: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+main .cards .card1 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/banner-1.jpg?v=1671871955);
+    background-size: cover;
+    background-position: center;
+}
+
+main .cards .card .card-content p {
+    font-size: 24px;
+    width: 70%;
+    font-weight: 700;
+}
+
+main .cards .card .card-content .shop-now {
+    padding: 10px 30px;
+    background-color: #f5ab1e;
+    color: white;
+    border-radius: 50px;
+    border: 3px solid #f5ab1e;
+    transition: all 0.2s ease-in-out;
+}
+
+main .cards .card .card-content .shop-now:hover {
+    background-color: transparent;
+    border: 3px solid #f5ab1e;
+}
+
+main .cards .card2 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/banner-3.jpg?v=1671689630);
+    background-size: cover;
+    background-position: center;
+}
+
+main .cards .card:hover {
+    background-position: bottom;
+}
+
+main .categoryies {
+    width: 100%;
+    position: relative;
+    height: 50vh;
+    background-color: #f7f7f7;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1c1c28;
+    text-align: center;
+    padding-top: 50px;
+}
+
+main .categoryies .category-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    gap: 2%;
+    position: relative;
+    margin: 20px auto;
+    height: 70%;
+    transition: all .2s ease-in-out;
+}
+
+.items {
+    display: flex;
+
+}
+
+main .categoryies .category-content .category {
+    width: 60%;
+    position: relative;
+    height: 50%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50%;
+    cursor: pointer;
+}
+
+main .categoryies .category-content .category1 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/cat4.jpg?v=1613778269);
+    background-size: cover;
+    background-position: center;
+}
+
+main .categoryies .category-content .category2 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/cat8.jpg?v=1613778270);
+    background-size: cover;
+    background-position: center;
+}
+
+main .categoryies .category-content .category3 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/cat7.jpg?v=1613778270);
+    background-size: cover;
+    background-position: center;
+}
+
+main .categoryies .category-content .category4 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/cat6.jpg?v=1613778270);
+    background-size: cover;
+    background-position: center;
+}
+
+main .categoryies .category-content .category5 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/cat3.jpg?v=1613778269);
+    background-size: cover;
+    background-position: center;
+}
+
+main .categoryies .category-content .category6 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/cat5.jpg?v=1613778270);
+    background-size: cover;
+    background-position: center;
+}
+
+main .categoryies .category-content .category .img {
+    position: relative;
+    width: 0%;
+    height: 0%;
+    display: flex;
+    transition: all 0.2s ease-in-out;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+main .categoryies .category-content .category .img span {
+    color: whitesmoke;
+    font-weight: 500;
+    opacity: 0;
+    white-space: nowrap;
+}
+
+main .categoryies .category-content .category:hover .img {
+    width: 100%;
+    height: 100%;
+}
+
+main .categoryies .category-content .category:hover .img span {
+    opacity: 1;
+}
+
+main .categoryies .category-content .swiper-button-prev {
+    position: absolute;
+    bottom: 45%;
+    right: -1%;
+    margin: 0;
+    line-height: 0;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #fff;
+    background-color: #f5ab1e;
+    transition: all .2s ease-in-out;
+    opacity: 0;
+}
+
+main .categoryies .category-content .swiper-button-next {
+    position: absolute;
+    bottom: 45%;
+    left: -1%;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 20px;
+    transition: all .2s ease-in-out;
+    background-color: #f5ab1e;
+    opacity: 0;
+}
+
+main .categoryies .category-content:hover .swiper-button-next,
+main .categoryies .category-content:hover .swiper-button-prev {
+    opacity: 1;
+}
+
+main .categoryies .category-content .swiper-button-next:hover,
+main .categoryies .category-content .swiper-button-prev:hover {
+    background-color: #fff;
+    color: #f5ab1e;
+}
+
+main .trending-products {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+}
+
+main .trending-products .products-content {
+    height: 80%;
+    width: 60%;
+    margin: 0 auto;
+    display: grid;
+    position: relative;
+    grid-template-columns: repeat(4, 0.5fr);
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+main .trending-products .products-content .product {
+    height: 90%;
+}
+
+main .trending-products .products-content .product .img {
+    height: 75%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+}
+
+main .trending-products .products-content .product .img1 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/29.jpg?v=1620641842&width=635);
+}
+
+main .trending-products .products-content .product .img1:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/25_525c2823-683a-445e-b187-6fe7ca3f5a8e.jpg?v=1620641853&width=635);
+}
+
+main .trending-products .products-content .product .img2 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/27.jpg?v=1620641889&width=635);
+}
+
+main .trending-products .products-content .product .img2:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/11_63bd7f85-bfa5-4d43-b09f-d5b24e398ef6.jpg?v=1620641903&width=635);
+}
+
+main .trending-products .products-content .product .img3 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/36_1.jpg?v=1595939147&width=635);
+}
+
+main .trending-products .products-content .product .img3:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/34.jpg?v=1595939147&width=635);
+}
+
+main .trending-products .products-content .product .img4 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/49.jpg?v=1595939069&width=635);
+}
+
+main .trending-products .products-content .product .img4:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/47.jpg?v=1595939069&width=635);
+}
+
+main .trending-products .products-content .product a {
+    color: #4f4f50;
+    transition: all .2s ease-in-out;
+    font-weight: 500;
+}
+
+main .trending-products .products-content .product a:hover {
+    color: #f5ab1e;
+}
+
+main .trending-products .products-content .product p span {
+    font-weight: 700;
+}
+
+main .trending-products .products-content .product i {
+    color: #f5ab1e;
+}
+
+main .trending-products .products-content .product>span {
+    color: #7f7f7f;
+}
+
+main .trending-products .products-content .swiper-button-prev {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 50%;
+    left: 0%;
+    border-radius: 50%;
+    background-color: #f5ab1e;
+    color: whitesmoke;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+main .trending-products .products-content .swiper-button-next {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 50%;
+    border-radius: 50%;
+    right: 0%;
+    background-color: #f5ab1e;
+    color: whitesmoke;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+main .trending-products .products-content .swiper-button-next:hover,
+main .trending-products .products-content .swiper-button-prev:hover {
+    background-color: whitesmoke;
+    color: #f5ab1e;
+}
+
+.Deal-of-the-day {
+    width: 100%;
+    position: relative;
+    height: 50vh;
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/dealbanner.webp?v=1705901282);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding-top: 5%;
+}
+
+.Deal-of-the-day .section-content {
+    width: 60%;
+    margin: 0 auto;
+    height: 80%;
+}
+
+.Deal-of-the-day .section-content>p {
+    font-size: 18px;
+    font-weight: 600;
+    margin-left: 10px;
+    color: whitesmoke;
+}
+
+.Deal-of-the-day .section-content h3 {
+    color: whitesmoke;
+    font-weight: 600;
+    padding: 10px;
+    padding-left: 50px;
+}
+
+.Deal-of-the-day .section-content ul {
+    list-style: none;
+    display: grid;
+    width: 30%;
+    grid-template-columns: repeat(4, .5fr);
+    position: relative;
+    height: 32%;
+    gap: 10px;
+}
+
+.Deal-of-the-day .section-content ul li {
+    background-color: #f5ab1e;
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    color: whitesmoke;
+}
+
+.Deal-of-the-day .section-content ul li p {
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.Deal-of-the-day .section-content ul li span {
+    font-size: 12px;
+}
+
+.Deal-of-the-day .section-content .shop-now {
+    padding: 10px 30px;
+    background-color: #f5ab1e;
+    color: white;
+    border-radius: 50px;
+    border: 3px solid #f5ab1e;
+    margin-left: 70px;
+    transition: all 0.2s ease-in-out;
+}
+
+.Deal-of-the-day .section-content .shop-now:hover {
+    background-color: transparent;
+    border: 3px solid #f5ab1e;
+}
+
+main .our-products {
+    width: 100%;
+    height: 120vh;
+    position: relative;
+    margin-bottom: 5%;
+}
+
+main .our-products .links {
+    display: flex;
+    width: 30%;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    height: 5%;
+    margin: 0 auto;
+    white-space: nowrap;
+}
+
+main .our-products .links li a {
+    color: black;
+    font-weight: 600;
+    transition: all .2s ease-in-out;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+    border-radius: 25px;
+}
+
+main .our-products .links li a:hover {
+    border: 2px solid black;
+}
+
+main .our-products .links li:first-of-type a {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 2px solid black;
+}
+
+main .our-products .products-content {
+    width: 70%;
+    height: 90%;
+    position: relative;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(4, 0.5fr);
+    margin: 0 auto;
+}
+
+main .our-products .products-content .product {
+    width: 90%;
+    height: 90%;
+    cursor: pointer;
+}
+
+main .our-products .products-content .product .img {
+    width: 100%;
+    height: 80%;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: all .2s ease-in-out;
+}
+
+main .our-products .products-content .product .img span {
+    position: absolute;
+    color: #fff;
+    right: 0;
+    border-radius: 25px;
+    padding: 1px 8px;
+    font-size: 14px;
+}
+
+main .our-products .products-content .product a {
+    color: #232323;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: all .2s ease-in-out;
+}
+
+main .our-products .products-content .product a:hover {
+    color: #f5ab1e;
+}
+
+main .our-products .products-content .product p span {
+    font-weight: 700;
+}
+
+main .our-products .products-content .product i {
+    color: #f5ab1e;
+}
+
+main .our-products .products-content .product>span {
+    font-weight: 400;
+    color: #7f7f7f;
+}
+
+main .our-products .products-content .product .img1 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/29.jpg?v=1620641842&width=635);
+}
+
+main .our-products .products-content .product .img1:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/25_525c2823-683a-445e-b187-6fe7ca3f5a8e.jpg?v=1620641853&width=635);
+}
+
+main .our-products .products-content .product .img2 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/27.jpg?v=1620641889&width=635);
+}
+
+main .our-products .products-content .product .img2:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/11_63bd7f85-bfa5-4d43-b09f-d5b24e398ef6.jpg?v=1620641903&width=635);
+}
+
+main .our-products .products-content .product .img3 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/36_1.jpg?v=1595939147&width=635);
+}
+
+main .our-products .products-content .product .img3:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/34.jpg?v=1595939147&width=635);
+}
+
+main .our-products .products-content .product .img4 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/49.jpg?v=1595939069&width=635);
+}
+
+main .our-products .products-content .product .img4:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/47.jpg?v=1595939069&width=635);
+}
+
+main .our-products .products-content .product .img5 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/16.jpg?v=1620642098&width=635);
+}
+
+main .our-products .products-content .product .img5:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/18_ba24dbe5-edaf-4e10-bd41-3a592dbc127b.jpg?v=1620642098&width=635);
+}
+
+main .our-products .products-content .product .img6 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/9_2eaa4c90-883b-4c16-b83b-dd3128df3c76.jpg?v=1660816511&width=635);
+}
+
+main .our-products .products-content .product .img6:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/4_c5264f00-c8a3-4f0a-a992-eb10bf8c36a2.jpg?v=1660816511&width=635);
+}
+
+main .our-products .products-content .product .img7 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/3_f7390f79-2601-4bf0-a996-6635b67d28c7.jpg?v=1620644039&width=635);
+}
+
+main .our-products .products-content .product .img7:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/25_525c2823-683a-445e-b187-6fe7ca3f5a8e.jpg?v=1620641853&width=635);
+}
+
+main .our-products .products-content .product .img8 {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/44.jpg?v=1595938822&width=635);
+}
+
+main .our-products .products-content .product .img8:hover {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/products/45.jpg?v=1595938822&width=635);
+}
+
+main .our-products .swiper-button-prev {
+    position: absolute;
+    top: 50%;
+    left: -2.5%;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: whitesmoke;
+    transition: all .2s ease-in-out;
+    background-color: #f5ab1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+main .our-products .swiper-button-next {
+    position: absolute;
+    top: 50%;
+    right: 0%;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    transition: all .2s ease-in-out;
+    color: whitesmoke;
+    background-color: #f5ab1e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+main .our-products .swiper-button-prev:hover,
+main .our-products .swiper-button-next:hover {
+    background-color: whitesmoke;
+    color: #f5ab1e;
+}
+
+main .testmonial {
+    width: 100%;
+    position: relative;
+    height: 70vh;
+    background-color: #f9f9f9;
+}
+
+main .testmonial .testmonial-content {
+    width: 70%;
+    position: relative;
+    height: 60%;
+    gap: 30px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .testmonial .testmonial-content .review {
+    width: 50%;
+    height: 100%;
+    border: 1px solid #eee;
+    padding: 50px;
+    text-align: center;
+}
+
+main .testmonial .testmonial-content .review .img {
+    background-color: #f5ab1e;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    position: relative;
+}
+
+main .testmonial .testmonial-content .review .img i {
+    font-size: 25px;
+    color: whitesmoke;
+}
+
+main .testmonial .testmonial-content .review .img .border {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    top: 50%;
+    border: 1px solid #f5ab1e !important;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+main .testmonial .testmonial-content .review h3 {
+    font-size: 24px;
+    margin: 10px;
+}
+
+main .testmonial .testmonial-content .review p {
+    color: #7f7f7f;
+}
+
+main .testmonial .testmonial-content .review h4 {
+    font-weight: 700;
+}
+
+main .testmonial .testmonial-content .review i {
+    color: #f5ab1e;
+}
+
+main .news {
+    width: 100%;
+    height: 90vh;
+    position: relative;
+}
+
+main .news .news-cards {
+    width: 65%;
+    height: 70%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+main .news .news-cards .news-card {
+    width: 100%;
+    height: 100%;
+    margin-top: 25%;
+    cursor: pointer;
+    border: 1px solid #7f7f7f93;
+}
+
+main .news .news-cards .news-card .img {
+    position: relative;
+    width: 100%;
+    height: 55%;
+    background-size: cover;
+    background-position: center;
+}
+
+main .news .news-cards .card1 .img {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/articles/blog-2_f16054cd-c759-43fc-a870-37322e322142.jpg?v=1674017013);
+}
+
+main .news .news-cards .card2 .img {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/articles/blog-4_1ff8c58f-79d1-4e97-bff0-e7c236171b97.jpg?v=1674017013);
+}
+
+main .news .news-cards .card3 .img {
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/articles/blog-3_01262cce-ca6e-4f5a-a9a8-93b9016af364.jpg?v=1674017013);
+}
+
+main .news .news-cards .news-card .img span {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: -8%;
+    left: 3%;
+    color: #eee;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    background-color: #f5ab1e;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-top-right-radius: 5px;
+}
+
+main .news .news-cards .news-card .details {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: #7f7f7f;
+    padding: 5px;
+}
+
+main .news .news-cards .news-card h4 {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px;
+}
+
+main .news .news-cards .news-card p {
+    padding: 10px;
+    color: #7f7f7f;
+    font-weight: 400;
+}
+
+main .news .news-cards .news-card .news-content a {
+    position: relative;
+    display: block;
+    margin: 10px;
+    margin-bottom: 100px;
+    color: #232323;
+    font-weight: 700;
+    transition: all .2s ease-in-out;
+}
+
+main .news .news-cards .news-card .news-content a i {
+    transition: all .2s ease-in-out;
+}
+
+main .news .news-cards .news-card .news-content a:hover i {
+    margin-left: 10px;
+    color: #f5ab1e;
+}
+
+main .news .news-cards .news-card .news-content a:hover {
+    color: #f5ab1e;
+}
+
+main .news .news-cards .shop-now {
+    padding: 10px 30px;
+    background-color: #f5ab1e;
+    color: white;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+    position: absolute;
+    bottom: 0%;
+    font-weight: 700;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid #f5ab1e;
+}
+
+main .news .news-cards .shop-now:hover {
+    background-color: transparent;
+}
+
+main .subscribe {
+    width: 100%;
+    height: 30vh;
+    position: relative;
+    background-image: url(https://vegina-store.myshopify.com/cdn/shop/files/banner3-min.jpg?v=1613780889);
+    background-position: center;
+    background-size: cover;
+}
+
+main .subscribe .subscribe-content {
+    width: 50%;
+    height: 90%;
+    position: absolute;
+    right: -15%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+main .subscribe .subscribe-content h3 {
+    color: #dee2e6;
+    font-weight: 700;
+}
+
+main .subscribe .subscribe-content p {
+    color: #dee2e6;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+main .subscribe .subscribe-content .email-subscribe {
+    width: 60%;
+    height: 20%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+}
+
+main .subscribe .subscribe-content .email-subscribe input {
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+    padding: 15px;
+    border: 0.5px solid #dee2e6;
+}
+
+main .subscribe .subscribe-content .email-subscribe button {
+    position: absolute;
+    top: 50%;
+    right: -11.5%;
+    transform: translate(-50%, -50%);
+    padding: 13.5px 30px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    background-color: #f5ab1e;
+    border-top-right-radius: 50px;
+    border: 1px solid #f5ab1e;
+    transition: all .2s ease-in-out;
+    border-bottom-right-radius: 50px;
+}
+
+main .subscribe .subscribe-content .email-subscribe button:hover {
+    color: #f5ab1e;
+    background-color: #fff;
+}
+
+/* Extra Small (xs) only: 0 to 575.98px */
+@media (max-width: 575.98px) {
+    .lower-header nav .upper-nav .icons {
+        left: 38%;
+    }
+
+    .upper-header p {
+        font-size: 12px;
+    }
+
+    .lower-header nav {
+        width: 80%;
+    }
+
+    .lower-header nav .upper-nav .logo img {
+        width: 85%;
+    }
+
+    .lower-header nav .upper-nav .search {
+        width: 40%;
+    }
+
+    .lower-header nav .upper-nav .search input {
+        font-size: 12px;
+    }
+
+    .lower-header nav .lower-nav .main-links li a {
+        font-size: 8.5px;
+        left: 42%;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel h4 {
+        padding-top: 20px;
+        font-size: 13px;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel p {
+        font-size: 12px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li i {
+        font-size: 19px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account h4 {
+        font-size: 12px;
+        padding-top: 20px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account {
+        white-space: nowrap;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        top: 28%;
+        left: 65%;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .lower-header nav .lower-nav .hotline img {
+        width: 3.5vw;
+        max-width: 150px;
+    }
+
+    .lower-header nav .upper-nav .search button {
+        padding: 7px 12px;
+        right: 3px;
+    }
+
+    .lower-header nav .lower-nav .main-links {
+        width: 95%;
+    }
+
+    .lower-header nav .lower-nav .main-links li {
+        height: 85%;
+    }
+
+    main .hero-section .carousel,
+    main .hero-section .carousel-inner,
+    main .hero-section .carousel-item {
+        height: 95%;
+    }
+
+    main .hero-section .carousel-item .content3 {
+        top: 57%;
+    }
+
+    main .hero-section .carousel-item .content3 span {
+        font-size: 16px;
+    }
+
+    main .hero-section .carousel-item .content3 .shop-now {
+        padding: 5px 10px;
+    }
+
+    main .hero-section .carousel-item .content3 p {
+        font-size: 35px;
+    }
+
+    main .hero-section .carousel-item .content p {
+        font-size: 25px;
+        margin-bottom: 20%;
+    }
+
+    main .hero-section .carousel-item .content span {
+        font-size: 12px;
+    }
+
+    main .hero-section .carousel-item .content .shop-now {
+        padding: 5px 10px;
+    }
+
+    main .hero-section .carousel-item .content {
+        top: 45%;
+    }
+
+    main .hero-section .carousel-item .content2 {
+        right: -10%;
+    }
+
+    main .hero-section .carousel-item .content2 p {
+        font-size: 30px;
+        margin-bottom: 8%;
+    }
+
+    main .hero-section .carousel-item .content2 .shop-now {
+        padding: 5px 10px;
+    }
+
+    main .cards {
+        height: 70vh;
+        margin-bottom: 30%;
+        flex-direction: column;
+    }
+
+    main .cards .card {
+        width: 75%;
+        height: 85%;
+    }
+
+    main .cards .card .card-content p {
+        font-size: 21px;
+    }
+
+    main .cards .card .card-content .shop-now {
+        padding: 5px 15px;
+    }
+
+    main .categoryies .category-content {
+        width: 100%;
+        height: 55%;
+        gap: 0;
+    }
+
+    main .trending-products {
+        height: 100vh;
+    }
+
+    main .categoryies .category-content .category {
+        width: 15%;
+        height: 35%;
+
+    }
+
+    main .categoryies .category-content .category:hover .img span {
+        font-size: 10px;
+    }
+
+    main .trending-products .products-content {
+        width: 90%;
+        grid-template-columns: repeat(2, 0.5fr);
+    }
+
+    main .trending-products .products-content .product {
+        height: 100%;
+    }
+
+    main .trending-products .products-content .swiper-button-next {
+        right: -5%;
+    }
+
+    main .trending-products .products-content .swiper-button-prev {
+        left: -5%;
+    }
+
+    .Deal-of-the-day .section-content ul {
+        width: 60%;
+        height: 30%;
+    }
+
+    main .our-products .links li:first-of-type a,
+    main .our-products .links li a {
+        font-size: 12px;
+    }
+
+    main .our-products {
+        margin-bottom: 40%;
+    }
+
+    main .our-products .products-content {
+        width: 80%;
+        height: 100%;
+        grid-template-columns: repeat(2, 0.5fr);
+        gap: 45px;
+    }
+
+    main .our-products .swiper-button-next {
+        top: 35%;
+        right: -12%;
+    }
+
+    main .our-products .swiper-button-prev {
+        top: 35%;
+        left: -12%;
+    }
+
+    main .our-products .products-content .product {
+        height: 95%;
+    }
+
+    main .testmonial .testmonial-content {
+        width: 90%;
+    }
+
+    main .testmonial .testmonial-content .review p {
+        font-size: 12px;
+    }
+
+    main .testmonial .testmonial-content .review {
+        padding: 5px;
+    }
+
+    main .testmonial .testmonial-content .review h4 {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review h3 {
+        font-size: 16px;
+    }
+
+    main .testmonial .testmonial-content .review i {
+        font-size: 14px;
+    }
+
+    main .news {
+        margin-bottom: 20%;
+        height: 200vh;
+    }
+
+    main .news .news-cards {
+        width: 90%;
+        height: 90%;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 50px;
+    }
+
+    main .news .news-cards .news-card .img span {
+        padding-top: 3%;
+        font-size: 25px;
+    }
+
+    main .news .news-cards .news-card .details span {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .news-card h4 {
+        font-size: 15px;
+    }
+
+    main .news .news-cards .news-card p {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .shop-now {
+        margin-bottom: -18%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe button {
+        right: -21%;
+        padding: 16.5px 20.5px;
+    }
+
+    main .subscribe .subscribe-content p {
+        font-size: 12px;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe {
+        width: 100%;
+        height: 25%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe input {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+
+
+
+}
+
+/* Small (sm) only: 576px to 767.98px */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .lower-header nav .upper-nav .icons {
+        left: 40%;
+    }
+
+    .upper-header p {
+        font-size: 12px;
+    }
+
+    .lower-header nav {
+        width: 80%;
+    }
+
+    .lower-header nav .upper-nav .logo img {
+        width: 85%;
+    }
+
+    .lower-header nav .upper-nav .search {
+        width: 40%;
+    }
+
+    .lower-header nav .upper-nav .search input {
+        font-size: 12px;
+    }
+
+    .lower-header nav .lower-nav .main-links li a {
+        font-size: 8.5px;
+        left: 42%;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel h4 {
+        padding-top: 20px;
+        font-size: 13px;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel p {
+        font-size: 12px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li i {
+        font-size: 19px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account h4 {
+        font-size: 12px;
+        padding-top: 20px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account {
+        white-space: nowrap;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        top: 28%;
+        left: 65%;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .lower-header nav .lower-nav .hotline img {
+        width: 3.5vw;
+        max-width: 150px;
+    }
+
+    .lower-header nav .upper-nav .search button {
+        padding: 7px 12px;
+        right: 3px;
+    }
+
+    .lower-header nav .lower-nav .main-links {
+        width: 95%;
+    }
+
+    .lower-header nav .lower-nav .main-links li {
+        height: 85%;
+    }
+
+    main .hero-section .carousel,
+    main .hero-section .carousel-inner,
+    main .hero-section .carousel-item {
+        height: 95%;
+    }
+
+    main .hero-section .carousel-item .content3 {
+        top: 57%;
+    }
+
+    main .hero-section .carousel-item .content3 span {
+        font-size: 16px;
+    }
+
+    main .hero-section .carousel-item .content3 .shop-now {
+        padding: 5px 10px;
+    }
+
+    main .hero-section .carousel-item .content3 p {
+        font-size: 35px;
+    }
+
+    main .hero-section .carousel-item .content p {
+        font-size: 25px;
+        margin-bottom: 20%;
+    }
+
+    main .hero-section .carousel-item .content span {
+        font-size: 12px;
+    }
+
+    main .hero-section .carousel-item .content .shop-now {
+        padding: 5px 10px;
+    }
+
+    main .hero-section .carousel-item .content {
+        top: 45%;
+    }
+
+    main .hero-section .carousel-item .content2 {
+        right: -10%;
+    }
+
+    main .hero-section .carousel-item .content2 p {
+        font-size: 30px;
+        margin-bottom: 8%;
+    }
+
+    main .hero-section .carousel-item .content2 .shop-now {
+        padding: 5px 10px;
+    }
+
+    main .cards {
+        height: 70vh;
+        margin-bottom: 30%;
+        flex-direction: column;
+    }
+
+    main .cards .card {
+        width: 75%;
+        height: 85%;
+    }
+
+    main .cards .card .card-content p {
+        font-size: 21px;
+    }
+
+    main .cards .card .card-content .shop-now {
+        padding: 5px 15px;
+    }
+
+    main .categoryies .category-content {
+        width: 100%;
+        height: 55%;
+        gap: 0;
+    }
+
+    main .trending-products {
+        height: 100vh;
+    }
+
+    main .categoryies .category-content .category {
+        width: 35%;
+        height: 35%;
+
+    }
+
+    main .trending-products .products-content {
+        width: 90%;
+        grid-template-columns: repeat(2, 0.5fr);
+    }
+
+    main .trending-products .products-content .product {
+        height: 100%;
+    }
+
+    main .trending-products .products-content .swiper-button-next {
+        right: -1%;
+    }
+
+    main .trending-products .products-content .swiper-button-prev {
+        left: -1%;
+    }
+
+    .Deal-of-the-day .section-content ul {
+        width: 60%;
+        height: 30%;
+    }
+
+    main .our-products .links li:first-of-type a,
+    main .our-products .links li a {
+        font-size: 12px;
+    }
+
+    main .our-products {
+        margin-bottom: 40%;
+    }
+
+    main .our-products .products-content {
+        width: 80%;
+        height: 100%;
+        grid-template-columns: repeat(3, 0.5fr);
+    }
+
+    main .our-products .products-content .product {
+        height: 80%;
+    }
+
+    main .testmonial .testmonial-content {
+        width: 90%;
+    }
+
+    main .testmonial .testmonial-content .review p {
+        font-size: 12px;
+    }
+
+    main .testmonial .testmonial-content .review {
+        padding: 5px;
+    }
+
+    main .testmonial .testmonial-content .review h4 {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review h3 {
+        font-size: 16px;
+    }
+
+    main .testmonial .testmonial-content .review i {
+        font-size: 14px;
+    }
+
+    main .news {
+        margin-bottom: 20%;
+        height: 200vh;
+    }
+
+    main .news .news-cards {
+        width: 90%;
+        height: 90%;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 50px;
+    }
+
+    main .news .news-cards .news-card .img span {
+        padding-top: 3%;
+        font-size: 25px;
+    }
+
+    main .news .news-cards .news-card .details span {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .news-card h4 {
+        font-size: 15px;
+    }
+
+    main .news .news-cards .news-card p {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .shop-now {
+        margin-bottom: -18%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe button {
+        right: -20%;
+        padding: 16.5px 20.5px;
+    }
+
+    main .subscribe .subscribe-content p {
+        font-size: 14px;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe {
+        width: 100%;
+        height: 25%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe input {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+
+
+}
+
+/* Medium (md) only: 768px to 991.98px */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .upper-header p {
+        font-size: 12px;
+    }
+
+    .lower-header nav {
+        width: 80%;
+    }
+
+    .lower-header nav .upper-nav .logo img {
+        width: 70%;
+    }
+
+    .lower-header nav .upper-nav .search {
+        width: 40%;
+    }
+
+    .lower-header nav .upper-nav .search input {
+        font-size: 12px;
+    }
+
+    .lower-header nav .lower-nav .main-links li a {
+        font-size: 10px;
+        left: 42%;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel h4 {
+        padding-top: 20px;
+        font-size: 13px;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel p {
+        font-size: 12px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li i {
+        font-size: 19px;
+    }
+
+
+    .lower-header nav .upper-nav .icons {
+
+        left: 40%;
+        width: 35%;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account h4 {
+        font-size: 12px;
+        padding-top: 20px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account {
+        white-space: nowrap;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        top: 28%;
+        left: 65%;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .lower-header nav .lower-nav .hotline img {
+        width: 2.5vw;
+        max-width: 150px;
+    }
+
+    .lower-header nav .upper-nav .search button {
+        padding: 7px 12px;
+        right: 3px;
+    }
+
+    .lower-header nav .lower-nav .main-links {
+        width: 70%;
+    }
+
+    main .hero-section .carousel,
+    main .hero-section .carousel-inner,
+    main .hero-section .carousel-item {
+        height: 95%;
+    }
+
+    main .hero-section .carousel-item .content3 {
+        top: 57%;
+    }
+
+    main .hero-section .carousel-item .content3 span {
+        font-size: 16px;
+    }
+
+    main .hero-section .carousel-item .content3 .shop-now {
+        padding: 7px 22px;
+    }
+
+    main .hero-section .carousel-item .content3 p {
+        font-size: 45px;
+    }
+
+    main .hero-section .carousel-item .content p {
+        font-size: 30px;
+        margin-bottom: 20%;
+    }
+
+    main .hero-section .carousel-item .content .shop-now {
+        padding: 8px 20px;
+    }
+
+    main .hero-section .carousel-item .content {
+        top: 40%;
+    }
+
+    main .hero-section .carousel-item .content2 {
+        right: -10%;
+    }
+
+    main .hero-section .carousel-item .content2 p {
+        font-size: 38px;
+        margin-bottom: 8%;
+    }
+
+    main .hero-section .carousel-item .content2 .shop-now {
+        padding: 8px 20px;
+    }
+
+    main .cards {
+        height: 70vh;
+        margin-bottom: 30%;
+        flex-direction: column;
+    }
+
+    main .cards .card {
+        width: 75%;
+        height: 85%;
+    }
+
+    main .cards .card .card-content p {
+        font-size: 21px;
+    }
+
+    main .cards .card .card-content .shop-now {
+        padding: 5px 15px;
+    }
+
+    main .categoryies .category-content {
+        width: 100%;
+        height: 55%;
+        gap: 0;
+    }
+
+    main .trending-products {
+        height: 100vh;
+        width: 80%;
+        margin: 0 auto;
+        margin-bottom: 10%;
+    }
+
+    main .trending-products .products-content {
+        width: 90%;
+        height: 100%;
+        grid-template-columns: repeat(2, 0.5fr);
+    }
+
+    main .trending-products .products-content .product {
+        height: 100%;
+    }
+
+    main .trending-products .products-content .swiper-button-next {
+        right: -1%;
+    }
+
+    main .trending-products .products-content .swiper-button-prev {
+        left: -1%;
+    }
+
+    .Deal-of-the-day .section-content ul {
+        width: 60%;
+        height: 30%;
+    }
+
+    main .our-products .links li:first-of-type a,
+    main .our-products .links li a {
+        font-size: 12px;
+    }
+
+    main .our-products {
+        margin-bottom: 25%;
+    }
+
+    main .our-products .products-content {
+        width: 80%;
+        height: 100%;
+        grid-template-columns: repeat(3, 0.5fr);
+    }
+
+    main .our-products .products-content .product {
+        height: 80%;
+    }
+
+    main .testmonial .testmonial-content .review p {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review {
+        padding: 25px;
+    }
+
+    main .testmonial .testmonial-content .review h4 {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review h3 {
+        font-size: 20px;
+    }
+
+    main .testmonial .testmonial-content .review i {
+        font-size: 14px;
+    }
+
+    main .news {
+        margin-bottom: 20%;
+        height: 120vh;
+    }
+
+    main .news .news-cards {
+        width: 90%;
+        height: 90%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main .news .news-cards .news-card .img span {
+        padding-top: 3%;
+        font-size: 25px;
+    }
+
+    main .news .news-cards .news-card .details span {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .news-card h4 {
+        font-size: 15px;
+    }
+
+    main .news .news-cards .news-card p {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .shop-now {
+        margin-bottom: -18%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe button {
+        right: -19.5%;
+        padding: 14.5px 25px;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe {
+        width: 75%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe input {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+
+}
+
+/* Large (lg) only: 992px to 1199.98px */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .upper-header p {
+        font-size: 15px;
+    }
+
+    .lower-header nav .upper-nav .search input {
+        font-size: 12px;
+    }
+
+    .lower-header nav .lower-nav .main-links li a {
+        font-size: 10px;
+        left: 42%;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel h4 {
+        padding-top: 20px;
+        font-size: 15px;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel p {
+        font-size: 12px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li i {
+        font-size: 19px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account h4 {
+        font-size: 12px;
+        padding-top: 20px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account {
+        white-space: nowrap;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        top: 28%;
+        left: 65%;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .lower-header nav .lower-nav .hotline img {
+        width: 2.5vw;
+        max-width: 150px;
+    }
+
+    .lower-header nav .upper-nav .search button {
+        padding: 7px 12px;
+        right: 3px;
+    }
+
+    .lower-header nav .lower-nav .main-links {
+        width: 70%;
+    }
+
+    main .hero-section .carousel,
+    main .hero-section .carousel-inner,
+    main .hero-section .carousel-item {
+        height: 95%;
+    }
+
+    main .hero-section .carousel-item .content3 {
+        top: 57%;
+    }
+
+    main .hero-section .carousel-item .content3 span {
+        font-size: 16px;
+    }
+
+    main .hero-section .carousel-item .content3 .shop-now {
+        padding: 7px 22px;
+    }
+
+    main .hero-section .carousel-item .content3 p {
+        font-size: 45px;
+    }
+
+    main .hero-section .carousel-item .content p {
+        font-size: 38px;
+        margin-bottom: 20%;
+    }
+
+    main .hero-section .carousel-item .content .shop-now {
+        padding: 8px 20px;
+    }
+
+    main .hero-section .carousel-item .content {
+        top: 40%;
+    }
+
+    main .hero-section .carousel-item .content2 {
+        right: -10%;
+    }
+
+    main .hero-section .carousel-item .content2 p {
+        font-size: 38px;
+        margin-bottom: 8%;
+    }
+
+    main .hero-section .carousel-item .content2 .shop-now {
+        padding: 8px 20px;
+    }
+
+    main .cards {
+        height: 40vh;
+        margin-bottom: 15%;
+    }
+
+    main .cards .card {
+        width: 40%;
+        height: 85%;
+    }
+
+    main .cards .card .card-content p {
+        font-size: 21px;
+    }
+
+    main .cards .card .card-content .shop-now {
+        padding: 5px 15px;
+    }
+
+    main .categoryies .category-content {
+        width: 90%;
+    }
+
+    main .trending-products .products-content {
+        width: 90%;
+    }
+
+    main .trending-products .products-content .product {
+        height: 80%;
+    }
+
+    main .trending-products .products-content .swiper-button-next {
+        right: -1%;
+    }
+
+    main .trending-products .products-content .swiper-button-prev {
+        left: -1%;
+    }
+
+    .Deal-of-the-day .section-content ul {
+        width: 50%;
+    }
+
+    main .our-products .links li:first-of-type a,
+    main .our-products .links li a {
+        font-size: 12px;
+    }
+
+    main .our-products {
+        margin-bottom: 10%;
+    }
+
+    main .our-products .products-content {
+        width: 80%;
+    }
+
+    main .our-products .products-content .product {
+        height: 80%;
+    }
+
+    main .testmonial .testmonial-content .review p {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review {
+        padding: 30px;
+    }
+
+    main .testmonial .testmonial-content .review h4 {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review h3 {
+        font-size: 20px;
+    }
+
+    main .testmonial .testmonial-content .review i {
+        font-size: 14px;
+    }
+
+    main .news {
+        margin-bottom: 10%;
+    }
+
+    main .news .news-cards {
+        width: 90%;
+        height: 65%;
+    }
+
+    main .news .news-cards .news-card .img span {
+        padding-top: 3%;
+        font-size: 25px;
+    }
+
+    main .news .news-cards .news-card .details span {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .news-card h4 {
+        font-size: 15px;
+    }
+
+    main .news .news-cards .news-card p {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .shop-now {
+        margin-bottom: -5%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe button {
+        right: -19.5%;
+        padding: 10.5px 25px;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe input {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+}
+
+/* Extra Large (xl) only: 1200px to 1399.98px */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .lower-header nav .lower-nav .main-links li a {
+        font-size: 11px;
+        left: 42%;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel h4 {
+        padding-top: 20px;
+        font-size: 15px;
+    }
+
+    .lower-header nav .lower-nav .hotline .tel p {
+        font-size: 12px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li i {
+        font-size: 19px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account h4 {
+        font-size: 12px;
+        padding-top: 20px;
+    }
+
+    .lower-header nav .upper-nav .icons ul li .account {
+        white-space: nowrap;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        top: 28%;
+        left: 65%;
+    }
+
+    .lower-header nav .upper-nav .icons ul li span.circle {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .lower-header nav .lower-nav .hotline img {
+        width: 2vw;
+        max-width: 100px;
+    }
+
+    .lower-header nav .upper-nav .search button {
+        padding: 8px 12px;
+    }
+
+    main .hero-section .carousel,
+    main .hero-section .carousel-inner,
+    main .hero-section .carousel-item {
+        height: 95%;
+    }
+
+    main .hero-section .carousel-item .content3 {
+        top: 65%;
+    }
+
+    main .hero-section .carousel-item .content3 p {
+        font-size: 50px;
+    }
+
+    main .hero-section .carousel-item .content p {
+        font-size: 45px;
+        margin-bottom: 15%;
+    }
+
+    main .hero-section .carousel-item .content2 {
+        right: -10%;
+    }
+
+    main .hero-section .carousel-item .content2 p {
+        font-size: 50px;
+        margin-bottom: 8%;
+    }
+
+    main .cards {
+        height: 40vh;
+        margin-bottom: 15%;
+    }
+
+    main .cards .card {
+        width: 40%;
+        height: 85%;
+    }
+
+    main .categoryies .category-content {
+        width: 80%;
+    }
+
+    main .trending-products .products-content {
+        width: 80%;
+    }
+
+    main .trending-products .products-content .swiper-button-next {
+        right: -1%;
+    }
+
+    main .trending-products .products-content .swiper-button-prev {
+        left: -1%;
+    }
+
+    .Deal-of-the-day .section-content ul {
+        width: 40%;
+    }
+
+    main .our-products {
+        margin-bottom: 10%;
+    }
+
+    main .testmonial .testmonial-content .review p {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review h4 {
+        font-size: 14px;
+    }
+
+    main .testmonial .testmonial-content .review h3 {
+        font-size: 20px;
+    }
+
+    main .testmonial .testmonial-content .review i {
+        font-size: 14px;
+    }
+
+    main .news {
+        margin-bottom: 10%;
+    }
+
+    main .news .news-cards {
+        width: 80%;
+    }
+
+    main .news .news-cards .news-card .img span {
+        padding-top: 3%;
+        font-size: 25px;
+    }
+
+    main .news .news-cards .news-card .details span {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .news-card h4 {
+        font-size: 16px;
+    }
+
+    main .news .news-cards .news-card p {
+        font-size: 14px;
+    }
+
+    main .news .news-cards .shop-now {
+        margin-bottom: -5%;
+    }
+
+    main .subscribe .subscribe-content .email-subscribe button {
+        right: -17.5%;
+        padding: 10.5px 30px
+    }
+
+    main .subscribe .subscribe-content .email-subscribe input {
+        padding: 18px;
+    }
+}
+
+/* Extra Extra Large (xxl) only: ≥ 1400px */
+@media (min-width: 1400px) {
+    /* .hero-section{ */
+    /* background-color: red; */
+    /* } */
+}
